@@ -7,6 +7,9 @@
   "mixins": [
     "GrapplingHookEntityMixin"
   ],
+  "client": [
+    "client.GrapplingHookRendererMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   }
