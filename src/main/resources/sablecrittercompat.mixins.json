@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.blorbee.sablecrittercompat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "sablecrittercompat.refmap.json",
+  "mixins": [
+
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
