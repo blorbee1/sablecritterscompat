@@ -14,16 +14,6 @@ public class SableCritterCompat {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public SableCritterCompat(IEventBus modEventBus, ModContainer modContainer) {
-
-
         LOGGER.info("Sable Critters Compat started");
-    }
-
-    public static Component lang(String path, Object... args) {
-        return Component.translatable(MOD_ID + "." + path, args);
-    }
-
-    public static ResourceLocation path(final String path) {
-        return ResourceLocation.tryBuild(MOD_ID, path);
     }
 }

@@ -5,7 +5,7 @@
   "compatibilityLevel": "JAVA_21",
   "refmap": "sablecrittercompat.refmap.json",
   "mixins": [
-
+    "GrapplingHookEntityMixin"
   ],
   "injectors": {
     "defaultRequire": 1

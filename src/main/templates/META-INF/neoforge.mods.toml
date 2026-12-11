@@ -10,6 +10,7 @@ config="${mod_id}.mixins.json"
     version="${mod_version}"
     displayName="${mod_name}"
     authors="${mod_authors}"
+    logoFile="icon.png"
     description='''${mod_description}'''
 
 [[dependencies.${mod_id}]]
