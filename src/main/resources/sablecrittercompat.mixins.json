@@ -8,7 +8,8 @@
     "GrapplingHookEntityMixin"
   ],
   "client": [
-    "client.GrapplingHookRendererMixin"
+    "client.GrapplingHookRendererMixin",
+    "client.LevelRendererMixin"
   ],
   "injectors": {
     "defaultRequire": 1
